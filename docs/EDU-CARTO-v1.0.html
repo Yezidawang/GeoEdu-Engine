@@ -1,0 +1,98 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EDU-CARTO 教学地图视觉风格完整复用资料 v1.0</title>
+<style>
+:root{--p:#f3efe5;--c:#fbf8f0;--i:#25251f;--m:#6e6e66;--l:#c9c3b6;--o:#b87638;--g:#bd963e;--u:#8b506a;--b:#829fa8}
+*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:16px/1.75 "Microsoft YaHei",system-ui,sans-serif}.w{max-width:1120px;margin:auto;padding:42px 24px 80px}
+header{border-top:9px solid var(--o);padding:48px 0 32px}.ey{color:var(--o);font-weight:900;letter-spacing:.14em;font-size:12px}h1,h2{font-family:"Songti SC","SimSun",serif}h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:.2em 0}.lead{font-size:19px;max-width:800px;color:#4c4c45}
+nav{position:sticky;top:0;background:#f3efe5ee;backdrop-filter:blur(8px);border-block:1px solid var(--l);padding:9px 0;overflow:auto;white-space:nowrap}nav a{margin-right:18px;text-decoration:none;color:var(--i);font-weight:700;font-size:13px}
+section{margin:62px 0}.n{color:var(--o);font-weight:900;font-size:12px;letter-spacing:.12em}h2{font-size:32px;margin:5px 0 20px}.q{font:25px/1.55 "Songti SC","SimSun",serif;border-left:6px solid var(--g);background:#eae4d8;padding:16px 22px;margin:25px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:var(--c);border:1px solid var(--l);padding:19px}.card b{display:block;font-size:18px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--c);font-size:14px}th,td{padding:11px 13px;border-bottom:1px solid var(--l);text-align:left;vertical-align:top}th{background:#e8e2d6}
+.code{white-space:pre-wrap;background:#292923;color:#f4f0e6;padding:20px;font:13px/1.7 Consolas,monospace;border-radius:4px}.flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.s{background:var(--c);border:1px solid var(--l);padding:9px 12px;font-weight:800}.a{color:var(--o);font-size:20px}
+.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}.sw div{min-height:85px;padding:8px;display:flex;align-items:end;font-size:11px;border:1px solid #0002}.check{columns:2}.check p{break-inside:avoid}.check p:before{content:"□ ";color:var(--o);font-weight:bold}
+footer{border-top:1px solid var(--l);padding-top:22px;color:var(--m);font-size:13px}@media(max-width:700px){.grid{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,1fr)}.check{columns:1}.w{padding:24px 17px 60px}}
+</style></head><body><main class="w">
+<header><div class="ey">EDU-CARTO · EDUCATIONAL CARTOGRAPHY VISUAL SKILL</div><h1>教学地图视觉风格<br>完整复用资料</h1><p class="lead">基于本轮《中国国家地理》式教材地图样本 001—007 的连续分析，沉淀为可交给 AI、设计师和开发者重复调用的视觉母规范。适用于 2D 教学地图、专题图、HTML 地图系统，并作为后续 3D 地形系统的 Core。</p></header>
+<nav><a href="#p">定位</a><a href="#v">视觉</a><a href="#g">语法</a><a href="#s">样本</a><a href="#t">教学</a><a href="#l">标签</a><a href="#ai">AI执行</a><a href="#ck">验收</a></nav>
+
+<section id="p"><div class="n">01 / POSITION</div><h2>不是复刻配色，而是复用信息设计逻辑</h2><div class="q">地图负责空间，信息图负责叙事，教材负责知识层级。</div>
+<div class="grid"><div class="card"><b>底图退后</b>行政区、普通地名、环境纹理只承担定位，不与专题争夺注意力。</div><div class="card"><b>专题前进</b>本课知识与当前焦点获得最高权重；彩色通常意味着“现在需要读”。</div><div class="card"><b>问题先于图层</b>先判断学生要回答什么空间问题，再决定点、线、面、圈、流或数值。</div></div>
+<p><b>总体气质：</b>低饱和、编辑式、Atlas 感、纸质感、轻学术、教学导向；拒绝科技大屏、霓虹发光、强渐变、玻璃拟态和无意义的 UI 卡片堆叠。</p></section>
+
+<section id="v"><div class="n">02 / VISUAL SYSTEM</div><h2>颜色是语义，不是装饰</h2>
+<div class="sw"><div style="background:#f3efe5">Paper 暖白</div><div style="background:#dedbd2">Land 暖灰</div><div style="background:#d8e1e2">Sea 灰蓝</div><div style="background:#829fa8;color:white">Water 水系</div><div style="background:#b87638;color:white">Theme 赭石</div><div style="background:#8b506a;color:white">Highlight 暗紫</div></div>
+<p>推荐约 <b>70–85% 中性色 + 10–20% 地理辅助色 + 5–10% 专题强调色</b>。一张图通常只设置 1 个主 Theme Color，必要时增加 1 个辅助色。</p>
+<table><tr><th>权重</th><th>对象</th><th>建议强度</th></tr><tr><td>L0</td><td>陆地、海洋、纸张</td><td>10%</td></tr><tr><td>L1</td><td>省界、省名、邻国</td><td>20%</td></tr><tr><td>L2</td><td>河流、山脉、主要城市、弱地形</td><td>35%</td></tr><tr><td>L3</td><td>本页专题对象</td><td>70%</td></tr><tr><td>L4</td><td>当前教学焦点</td><td>100%</td></tr></table>
+<p>权重必须深入到<b>对象级</b>：同样是城市、河流、边界，也可以因教学任务不同而拥有不同视觉强度。</p></section>
+
+<section id="g"><div class="n">03 / MAP GRAMMAR</div><h2>七类核心空间表达语法</h2>
+<table><tr><th>语法</th><th>核心问题</th><th>用途与规则</th></tr>
+<tr><td><b>POINT</b></td><td>在哪里？</td><td>城市、遗址、港口、案例；普通点→重点点→核心点。</td></tr>
+<tr><td><b>LINE</b></td><td>如何延伸/联系？</td><td>河流、山脉、交通、边界、等值线；自然线/行政线/专题线分级。</td></tr>
+<tr><td><b>AREA</b></td><td>属于哪里/范围多大？</td><td>地形区、气候区、农业区；低饱和半透明面。</td></tr>
+<tr><td><b>ZONE</b></td><td>大致影响范围？</td><td>文化圈、模糊区域；虚线、点线、开放边界，不伪装成精确界线。</td></tr>
+<tr><td><b>FLOW</b></td><td>往哪里？</td><td>迁移、季风、洋流、交通、传播；方向+线宽+起终点。</td></tr>
+<tr><td><b>VALUE</b></td><td>这里有多少？</td><td>人口、产量、GDP、降水；数字标签/分级设色/比例符号/Top N。</td></tr>
+<tr><td><b>INSET</b></td><td>这里到底在哪里？</td><td>局部研究区的全国→省域→当前区域鹰眼定位。</td></tr></table>
+<p><b>组合原则：</b>空间关系交给 Map；数量比较交给 Chart；复杂解释交给 Annotation。三者共享同一视觉体系。</p></section>
+
+<section id="s"><div class="n">04 / SAMPLE 001—007</div><h2>七个样本留下了什么</h2>
+<table><tr><th>样本</th><th>核心问题</th><th>沉淀能力</th></tr>
+<tr><td>001 文化区</td><td>范围在哪里？</td><td>圈、面、层级、模糊边界、地图外标注</td></tr>
+<tr><td>002 劳务输出</td><td>往哪里？</td><td>粗箭头、路径、起终点、流向</td></tr>
+<tr><td>003 遗址分布</td><td>怎样分布？</td><td>点位等级、密度、局部裁切、弱地形纹理</td></tr>
+<tr><td>004 佳木斯</td><td>这里在哪里？</td><td>鹰眼图、尺度定位、专题点分类</td></tr>
+<tr><td>005 口岸贸易</td><td>空间+数量？</td><td>Map+Chart、重点边界、主题色联动</td></tr>
+<tr><td>006 大豆产量</td><td>各地有多少？</td><td>空间数值、分级设色、比例符号、排名强调</td></tr>
+<tr><td>007 极光记录</td><td>如何给证据？</td><td>极简证据地图、标签避让、引导线、探究态</td></tr></table>
+<p><b>稳定规律：</b>地图裁切由教学问题决定；地形晕渲只在有解释价值时开启；尺度变化应驱动信息显隐；最终导出必须“去 UI 化”，像 Atlas 页面而非 Dashboard 截图。</p></section>
+
+<section id="t"><div class="n">05 / TEACHING STATES</div><h2>数字地图的价值，是控制信息出现的时机</h2>
+<div class="flow"><div class="s">观察 Observe</div><span class="a">→</span><div class="s">探索 Explore</div><span class="a">→</span><div class="s">解释 Explain</div><span class="a">→</span><div class="s">结论 Conclude</div></div>
+<p><b>观察：</b>只给必要证据。 <b>探索：</b>点击、筛选、比较、隐藏、聚焦。 <b>解释：</b>逐步加入关联图层与注释。 <b>结论：</b>最后出现重点范围、因果关系和总结。</p>
+<div class="q">有时候地图不应该给答案，而应该给足够清晰的证据，让学生自己发现答案。</div></section>
+
+<section id="l"><div class="n">06 / LABEL & EDITORIAL</div><h2>标签避让与编辑式排版</h2>
+<div class="flow"><div class="s">直接贴点</div><span class="a">→</span><div class="s">上下左右避让</div><span class="a">→</span><div class="s">外移</div><span class="a">→</span><div class="s">引导线</div><span class="a">→</span><div class="s">地图外标注</div></div>
+<p>标签层级：<b>专题标题 &gt; 核心地点 &gt; 普通地点 &gt; 背景地名</b>。高密度区域宁可外移，也不要形成文字墙。留白用于分配注意力，而不是浪费空间。</p></section>
+
+<section id="ai"><div class="n">07 / AI SKILL</div><h2>可直接交给其他 AI 的执行指令</h2>
+<div class="code">【EDU-CARTO 教学地图视觉技能】
+目标：生成低饱和、编辑式、教学导向的专题地图；像高质量 Atlas / 教材专题页，而不是 GIS 控制台。
+
+执行：
+1. 识别教学主题与目标。
+2. 判断空间问题：位置 / 范围 / 分布 / 流动 / 联系 / 数值 / 比较 / 变化 / 原因。
+3. 确定尺度：全国 / 大区 / 省域 / 市域 / 流域 / 自定义区域。
+4. 选择语法：POINT / LINE / AREA / ZONE / FLOW / VALUE / INSET。
+5. 为每个对象分配 L0—L4 视觉权重。
+6. 删除与当前问题无关的信息。
+7. 设置一个主 Theme Color；必要时仅增加一个辅助色。
+8. 让底图、行政界线、普通地名主动退后。
+9. 标签碰撞按：贴点→避让→外移→引导线→地图外标注。
+10. 判断是否需要 Map+Chart / Inset / Annotation。
+11. 判断教学状态：Observe / Explore / Explain / Conclude。
+12. 检查学生能否在约 3 秒内知道“现在应该看哪里”。
+
+禁止：
+- 不为了丰富而增加颜色。
+- 不让所有边界、城市、河流拥有相同权重。
+- 不机械显示所有可用信息。
+- 不用高饱和色填满行政区。
+- 不使用霓虹、发光、科技大屏、玻璃拟态作为地图主体。
+- 不把最终地图做成 Dashboard。
+- 不把所有文字强塞进地图内部。
+- 不用精确实线表达本身模糊的空间范围。
+- 不为视觉效果牺牲空间关系正确性。
+- 不让装饰比教学专题醒目。</div></section>
+
+<section id="ck"><div class="n">08 / REVIEW</div><h2>最终验收只问这些问题</h2>
+<div class="check"><p>第一眼应该看哪里？</p><p>第二眼能发现什么空间关系？</p><p>背景有没有抢戏？</p><p>颜色是否都有语义？</p><p>有没有可以删除的无效元素？</p><p>模糊范围是否被画成了精确边界？</p><p>高密度标签是否避让？</p><p>局部地图是否需要鹰眼？</p><p>数量比较是否应该交给图表？</p><p>当前是证据态还是结论态？</p><p>成品是否仍有多余 UI 感？</p><p>空间关系与数据是否可靠？</p></div>
+<div class="q">不是把所有东西画出来，而是在控制学生这一秒应该看到什么。</div></section>
+
+<section><div class="n">09 / REUSE BOUNDARY</div><h2>后续项目如何继承</h2>
+<p><b>直接复用：</b>2D 中国地图、区域专题图、教材地图、HTML 交互地图，以及未来 3D 系统的 UI 和视觉母规范。</p>
+<p><b>单独扩展：</b>DEM、高程夸张、3D 摄像机、三维标签遮挡、剖面、Terrain Object 等放入 <b>EDU-CARTO Terrain 3D</b>，不要污染 Core。</p>
+<p>推荐长期架构：<b>EDU-CARTO Core → 课程/专题 Profile → 2D 验证 → Terrain 3D 扩展</b>。</p></section>
+
+<footer><b>EDU-CARTO 教学地图视觉风格完整复用资料 v1.0</b><br>来源：本轮《中国国家地理》式地图样本 001—007 的连续分析与归纳。用途：跨 AI 迁移、视觉指导、UI 原型、HTML 地图开发及后续 3D 地形系统。本文沉淀设计方法，不复制出版物具体版面或地图内容。</footer>
+</main></body></html>
